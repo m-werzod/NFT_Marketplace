@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Cardo:ital,wght@0,400;0,700;1,400&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nata+Sans:wght@100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sora:wght@100..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Cardo:ital,wght@0,400;0,700;1,400&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nata+Sans:wght@100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sora:wght@100..800&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+.wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+:root{
+ --font-family: "Work Sans", sans-serif;
+ --font-spacemono:"Space Mono", monospace;
+ --background-color:#2B2B2B;  
+ --secondaryback-color:#3B3B3B;
+ --btn-color:#A259FF;
+}
+header{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+    background-color: var(--background-color);
+    padding: 35px 50px;
+}
+header .logo{
+    width: 250px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+}
+ header .navbars{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+.navbars a{
+font-family: var(--font-family);
+font-weight: 600;
+font-style: SemiBold;
+font-size: 16px;
+color: #fff;
+text-decoration: none;
+}
+.navbars button img{
+  width: 20px;
+  height: 20px;
+}
+.navbars button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    color: #fff;
+    background-color: var(--btn-color);
+    border-radius: 20px;
+    font-family: var(--font-family);
+font-weight: 600;
+font-style: SemiBold;
+font-size: 16px;
+width: 152px;
+height: 60px;
+border: none;
+}
